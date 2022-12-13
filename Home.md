@@ -1,4 +1,4 @@
 Welcome to the documentation wiki!
 
-# Getting Started
+To begin, check out the sections on the right side of the wiki.
 
