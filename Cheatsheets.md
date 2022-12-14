@@ -1,1 +1,1 @@
-tbd
+# [Rebuilding Modules](https://github.com/toontownretro/documentation/blob/main/cheatsheets/rebuilding.md)
